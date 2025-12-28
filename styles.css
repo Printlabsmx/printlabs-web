@@ -1,0 +1,521 @@
+/* ================= RESET ================= */
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html {
+  scroll-behavior:smooth;
+}
+
+body {
+  font-family:'Montserrat', sans-serif;
+  background:#fff;
+  color:#111;
+}
+
+/* ================= HEADER ================= */
+header {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 50px;
+  box-shadow:0 2px 10px rgba(0,0,0,0.05);
+}
+
+nav ul {
+  list-style:none;
+  display:flex;
+  gap:30px;
+}
+
+nav a {
+  color:#111;
+  text-decoration:none;
+  font-weight:500;
+}
+
+/* ================= LOGO ================= */
+.logo-container {
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.logo-text {
+  font-size:1.5rem;
+  font-weight:700;
+}
+
+/* ================= DROPDOWN ================= */
+.dropdown {
+  position:relative;
+}
+
+.dropdown-menu {
+  display:none;
+  position:absolute;
+  top:100%;
+  left:0;
+  background:#fff;
+  border-radius:8px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.dropdown:hover .dropdown-menu {
+  display:block;
+}
+
+.dropdown-menu a {
+  display:block;
+  padding:10px 20px;
+}
+
+/* ================= HERO ================= */
+#hero {
+  background:#000;
+  color:#fff;
+  text-align:center;
+  padding:120px 20px;
+}
+
+#hero h1 {
+  font-size:2.5rem;
+  margin-bottom:20px;
+}
+
+#hero h1::after {
+  content:'';
+  display:block;
+  width:60px;
+  height:2px;
+  background:#fff;
+  margin:25px auto 0;
+  opacity:0.7;
+}
+
+/* ================= SERVICIOS ================= */
+#services {
+  padding:80px 50px;
+  text-align:center;
+}
+
+.services-container {
+  display:flex;
+  flex-direction:column;
+  gap:30px;
+  margin-top:40px;
+}
+
+.service-card {
+  border:1px solid #ddd;
+  border-radius:12px;
+  padding:30px;
+  background:#fff;
+  text-align:left;
+  transition:transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform:translateY(-6px);
+  box-shadow:0 10px 25px rgba(0,0,0,0.06);
+}
+
+.service-card h3 {
+  font-size:1.3rem;
+  margin-bottom:10px;
+}
+
+.service-card p {
+  color:#444;
+  line-height:1.6;
+}
+
+.service-card img {
+  width:100%;
+  max-width:300px;
+  margin-top:15px;
+  border-radius:8px;
+}
+
+/* Link sutil */
+.service-link {
+  display:inline-block;
+  margin-top:15px;
+  font-size:0.9rem;
+  color:#111;
+  opacity:0.6;
+  transition:opacity 0.3s ease;
+}
+
+.service-card:hover .service-link {
+  opacity:1;
+}
+
+/* ================= ENVÍOS ================= */
+#shipping {
+  background:#f9f9f9;
+  padding:80px 50px;
+  text-align:center;
+}
+
+.shipping-subtitle {
+  max-width:600px;
+  margin:0 auto 50px;
+  font-size:1.05rem;
+  color:#444;
+}
+
+.shipping-steps {
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(240px, 1fr));
+  gap:30px;
+  max-width:1000px;
+  margin:0 auto;
+}
+
+.shipping-step {
+  position:relative;
+  background:#fff;
+  border:1px solid #ddd;
+  border-radius:16px;
+  padding:35px 25px;
+  transition:transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.shipping-step:hover {
+  transform:translateY(-8px);
+  box-shadow:0 18px 35px rgba(0,0,0,0.08);
+}
+
+.shipping-step::before {
+  font-size:3rem;
+  font-weight:700;
+  color:#000;
+  opacity:0.05;
+  position:absolute;
+  top:20px;
+  right:25px;
+}
+
+.shipping-step:nth-child(1)::before { content:'01'; }
+.shipping-step:nth-child(2)::before { content:'02'; }
+.shipping-step:nth-child(3)::before { content:'03'; }
+
+/* ICONOS */
+.step-img {
+  width:60px;
+  height:60px;
+  object-fit:contain;
+  margin-bottom:18px;
+  filter:grayscale(100%);
+  transition:transform 0.3s ease, filter 0.3s ease;
+}
+
+.shipping-step:hover .step-img {
+  transform:scale(1.1);
+  filter:grayscale(0%);
+}
+
+/* Badges */
+.shipping-badges {
+  margin-top:45px;
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.shipping-badges span {
+  border:1px solid #ccc;
+  padding:10px 18px;
+  border-radius:30px;
+  font-size:0.9rem;
+  background:#fff;
+}
+
+/* ================= REDES ================= */
+#socials {
+  padding:60px 50px;
+  text-align:center;
+}
+
+.white-bg {
+  background:#fff;
+  padding:6px;
+  border-radius:8px;
+}
+
+#socials a {
+  display:inline-flex;
+  padding:10px;
+  border-radius:12px;
+}
+
+#socials img {
+  width:42px;
+  height:42px;
+  object-fit:contain;
+  transition:transform 0.3s ease;
+}
+
+#socials a:hover {
+  background:#f2f2f2;
+}
+
+#socials a:hover img {
+  transform:scale(1.15);
+}
+
+/* ================= FOOTER ================= */
+#footer {
+  background:#fff;
+  border-top:1px solid #e5e5e5;
+  padding:60px 50px 25px;
+  font-size:0.95rem;
+}
+
+.footer-container {
+  max-width:1200px;
+  margin:0 auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));
+  gap:40px;
+}
+
+.footer-col h3 {
+  font-size:1.4rem;
+  margin-bottom:12px;
+}
+
+.footer-col h4 {
+  font-size:1.05rem;
+  margin-bottom:12px;
+  font-weight:600;
+}
+
+.footer-col p,
+.footer-col li {
+  color:#444;
+  line-height:1.6;
+  margin-bottom:8px;
+}
+
+.footer-col ul {
+  list-style:none;
+}
+
+.footer-bottom {
+  margin-top:45px;
+  padding-top:20px;
+  border-top:1px solid #e5e5e5;
+  text-align:center;
+  font-size:0.85rem;
+  color:#666;
+}
+
+/* ================= WHATSAPP FLOAT ================= */
+.whatsapp-float {
+  width:90px;
+  height:90px;
+  border-radius:50%;
+  background:#22a552;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  box-shadow:0 10px 25px rgba(0,0,0,0.25);
+  cursor:pointer;
+  transition:transform 0.3s ease;
+}
+
+.whatsapp-float:hover {
+  transform:scale(1.12);
+}
+
+
+.whatsapp-float img {
+  width:45px;
+  height:45px;
+}
+
+.whatsapp-float.show {
+  opacity:1;
+  pointer-events:auto;
+}
+
+.whatsapp-float:hover {
+  transform:scale(1.12);
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:768px) {
+  header {
+    flex-direction:column;
+    align-items:flex-start;
+    gap:15px;
+  }
+
+  nav ul {
+    flex-direction:column;
+    gap:12px;
+  }
+
+  #hero h1 {
+    font-size:2rem;
+  }
+
+  #services,
+  #shipping,
+  #socials,
+  #footer {
+    padding-left:30px;
+    padding-right:30px;
+  }
+}
+/* GRID PRO PARA SERVICIOS */
+@media(min-width: 900px) {
+  .services-container {
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:30px;
+  }
+}
+/* ================= COTIZACIÓN ================= */
+#quote {
+  padding:80px 50px;
+  text-align:center;
+  background:#fff;
+}
+
+.quote-subtitle {
+  max-width:600px;
+  margin:0 auto 50px;
+  color:#444;
+}
+
+.quote-steps {
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(240px,1fr));
+  gap:30px;
+  max-width:1000px;
+  margin:0 auto;
+}
+
+.quote-step {
+  border:1px solid #ddd;
+  border-radius:16px;
+  padding:40px 30px;
+  background:#fff;
+  transition:transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.quote-step:hover {
+  transform:translateY(-6px);
+  box-shadow:0 15px 30px rgba(0,0,0,0.08);
+}
+
+.quote-number {
+  display:block;
+  font-size:2.8rem;
+  font-weight:700;
+  opacity:0.08;
+  margin-bottom:10px;
+}
+/* CTA BOTÓN */
+.cta-btn {
+  display:inline-block;
+  margin:40px auto 0;
+  padding:14px 28px;
+  border:2px solid #111;
+  color:#111;
+  text-decoration:none;
+  font-weight:600;
+  border-radius:40px;
+  transition:all 0.3s ease;
+}
+
+
+
+.cta-btn:hover {
+  background:#111;
+  color:#fff;
+}
+/* CONTENEDOR */
+.wa-container {
+  position:fixed;
+  bottom:25px;
+  right:25px;
+  z-index:999;
+}
+
+/* CHAT */
+.wa-chat {
+  position:absolute;
+  bottom:110px;
+  right:0;
+  width:300px;
+  background:#fff;
+  border-radius:18px;
+  box-shadow:0 18px 40px rgba(0,0,0,0.18);
+  padding:18px;
+  display:none;
+  flex-direction:column;
+  gap:12px;
+}
+
+/* TITULO */
+.wa-title {
+  font-weight:600;
+  font-size:1rem;
+  text-align:center;
+}
+
+/* TEXTAREA */
+.wa-chat textarea {
+  resize:none;
+  border:1px solid #ddd;
+  border-radius:12px;
+  padding:12px;
+  font-family:'Montserrat', sans-serif;
+  font-size:0.9rem;
+  min-height:80px;
+}
+
+/* BOTÓN */
+.wa-chat button {
+  border:none;
+  background:#111;
+  color:#fff;
+  padding:12px;
+  border-radius:30px;
+  font-weight:600;
+  cursor:pointer;
+  transition:transform 0.3s ease, opacity 0.3s ease;
+}
+
+.wa-chat button:hover {
+  transform:scale(1.05);
+  opacity:0.9;
+}
+/* Animación entrada chat */
+.wa-chat {
+  transform:translateY(10px) scale(0.95);
+  opacity:0;
+  transition:all 0.35s ease;
+}
+
+.wa-chat.show {
+  display:flex;
+  transform:translateY(0) scale(1);
+  opacity:1;
+}
+.wa-status {
+  color:#22a552;
+  font-size:0.8rem;
+  font-weight:500;
+}
+.service-card img {
+  max-height:180px;
+  object-fit:cover;
+}
